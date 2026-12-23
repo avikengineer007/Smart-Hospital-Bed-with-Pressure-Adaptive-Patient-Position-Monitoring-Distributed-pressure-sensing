@@ -1,0 +1,2 @@
+# Smart-Hospital-Bed-with-Pressure-Adaptive-Patient-Position-Monitoring-Distributed-pressure-sensing
+Smart hospital bed prototype for pressure-adaptive patient monitoring. Uses a 16x16 Velostat/FSR matrix, ESP32 deterministic air-cell control, and ML position classification (supine, lateral, prone, sitting, empty) to redistribute pressure, track loading time, and trigger caregiver alerts with hardware/software safety interlocks.
